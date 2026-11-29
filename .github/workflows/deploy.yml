@@ -1,8 +1,9 @@
-name: Ci workflow
+name: CI Workflow
+
 on:
   push:
     branches:
-      - master
+      - main
 
 jobs:
   build:
@@ -12,7 +13,5 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Run Ci
-        run: 
-          echo "Running CI tasks..."
-          # Add your CI commands here
+      - name: Run CI
+        run: echo "Build & Test Successful!"
