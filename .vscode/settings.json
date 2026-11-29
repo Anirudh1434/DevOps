@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./4",
+        "./6/test_"
+    ]
+}
